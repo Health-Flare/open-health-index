@@ -1,0 +1,15 @@
+name: Health Vietnam
+summary: 60 browser-private health calculators, 52 medical quizzes, 5 CC-BY-4.0 clinical AI skills, and a read-only MCP endpoint.
+category: communication
+platforms: [web, desktop]
+setup: easy
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: false
+license: CC-BY-4.0
+links:
+  source: https://github.com/healthvietnam/healthvietnam.com
+  website: https://healthvietnam.com/
+reviewed_on: 2026-12-24
+notes: Interactive calculators and health quizzes run in your browser with no account required; connecting external AI assistants to the zero-auth read-only MCP server or SKILL.md workflows sends queries to that AI provider—never share PHI. Educational reference only; includes a 15-language directory and 134,700+ Vietnam health facilities.
