@@ -1,0 +1,25 @@
+name: IBD Journal
+summary: "Diary for Crohn's disease and ulcerative colitis. Log stools, pain, flares, treatments and lab results, and make a PDF for your doctor."
+category: symptoms
+platforms: [android]
+setup: medium
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+exports: [PDF, CSV, Backup file]
+license: AGPL-3.0-only
+links:
+  source: https://github.com/Djef0o/IBD_Journal
+  fdroid: https://f-droid.org/packages/fr.ibdjournal.app/
+reviewed_on: 2026-12-25
+notes: "The internet is used only to look up food barcodes on Open Food Facts. The diary is locked with a PIN that can't be recovered, so keep a backup. CSV files come in a password-protected ZIP. Turning on calendar reminders copies treatment names to your calendar."
+screenshots:
+  - file: ../../assets/tools/ibd-journal/today.png
+    alt: "Today screen with a seven day stool chart, Meal and Stool buttons, and a feed of the day's stools and meals"
+    source: https://github.com/Djef0o/IBD_Journal/blob/e4d2f8e629fd9f647a150dd1f6af50acda7b7c5b/docs/screenshots/home.png
+    license: AGPL-3.0-only
+  - file: ../../assets/tools/ibd-journal/trends.png
+    alt: "Trends screen with a chart of stools per day coloured by type, 30 day totals, and a button to make a PDF report for a doctor"
+    source: https://github.com/Djef0o/IBD_Journal/blob/e4d2f8e629fd9f647a150dd1f6af50acda7b7c5b/docs/screenshots/trends.png
+    license: AGPL-3.0-only
