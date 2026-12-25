@@ -1,0 +1,17 @@
+name: Vocable AAC
+summary: "Speak by moving your head to choose phrases or type on a keyboard, with no hands needed. Made for people with ALS, MS, stroke or spinal cord injury."
+category: communication
+platforms: [ios, android]
+setup: easy
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+license: MIT
+links:
+  source: https://github.com/willowtreeapps/vocable-ios
+  website: https://vocable.app
+  play: https://play.google.com/store/apps/details?id=com.willowtree.vocable
+  appstore: https://apps.apple.com/app/id1497040547
+reviewed_on: 2026-12-25
+notes: "On iPhone and iPad, head tracking needs a Face ID camera; touch works too. The app sends usage statistics and we found no off switch. The optional Smart Assist feature sends questions it hears to an online AI. Android code is in a separate repo."
