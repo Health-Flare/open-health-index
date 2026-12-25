@@ -1,0 +1,16 @@
+name: OpenCare
+summary: "Share the care of a parent or relative: visit journal, medication schedule, calendar, vitals, tasks and costs in one place your family runs."
+category: records
+platforms: [self-hosted]
+setup: hard
+privacy:
+  data_location: self-hosted
+  account_required: true
+  works_offline: true
+exports: [JSON, iCal]
+license: AGPL-3.0-only
+links:
+  source: https://github.com/NexaFlowFrance/OpenCare
+  website: https://nexaflowfrance.github.io/OpenCare/
+reviewed_on: 2026-12-25
+notes: "Runs on your own server or a Windows PC. Accounts live on that server, and helpers can write by private link without one. Offline entries sync later. Weather comes from Open-Meteo. The optional AI can run on your computer or use a cloud service."
