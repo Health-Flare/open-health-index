@@ -1,0 +1,16 @@
+name: Asterics AAC
+summary: "Picture and word boards that speak for you, in any web browser. Works with touch, a mouse, a keyboard, a single switch or eye tracking."
+category: communication
+platforms: [web]
+setup: easy
+privacy:
+  data_location: mixed
+  account_required: false
+  works_offline: true
+exports: [OBZ, GRD backup, PDF]
+license: AGPL-3.0-only
+links:
+  source: https://github.com/asterics/Asterics-AAC
+  website: https://grid.asterics.eu/
+reviewed_on: 2026-12-25
+notes: "Formerly AsTeRICS Grid. Runs in the browser and works offline after the first visit. An optional account syncs boards, encrypted. The site counts visits with its own anonymised statistics. Symbol search, YouTube and radio need internet."
