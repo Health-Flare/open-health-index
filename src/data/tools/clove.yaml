@@ -1,0 +1,17 @@
+name: Clove
+summary: "Track symptoms, pain, energy, mood, meals and medications for a long-term condition, mark flare days, and look for patterns in charts."
+category: symptoms
+platforms: [ios]
+setup: easy
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+exports: [CSV, JSON backup]
+license: MIT
+links:
+  source: https://github.com/colbyb2/clove-ios
+  website: https://clove.gloaming.software/
+  appstore: https://apps.apple.com/us/app/clove-chronic-illness-tracker/id6748584263
+reviewed_on: 2026-12-25
+notes: "Makes no network requests of its own; weather is typed in by hand. The CSV holds part of your data, so use the JSON backup to move phones. The database has no extra encryption beyond what the iPhone provides."
