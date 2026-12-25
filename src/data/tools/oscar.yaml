@@ -1,0 +1,16 @@
+name: OSCAR
+summary: "See your CPAP data in detail: breathing events, leaks, pressure and oxygen levels for each night, with reports you can take to your doctor."
+category: body
+platforms: [desktop]
+setup: medium
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+exports: [CSV, PDF]
+license: GPL-3.0-only
+links:
+  source: https://gitlab.com/CrimsonNape/OSCAR-SQL
+  website: https://www.sleepfiles.com/OSCAR/
+reviewed_on: 2026-12-25
+notes: "For Windows, Mac and Linux. Reads the SD card from many CPAP machines, so check yours is supported. It goes online to check for updates, and uploads only if you choose to share a profile. Talk to your care team before changing any settings."
