@@ -1,0 +1,19 @@
+name: Open Food Facts
+summary: "Scan a food barcode to see ingredients, allergens and nutrition, and set the allergens you need to avoid. Run by a nonprofit."
+category: body
+platforms: [android, ios]
+setup: easy
+privacy:
+  data_location: mixed
+  account_required: false
+  works_offline: false
+exports: [CSV]
+license: Apache-2.0
+links:
+  source: https://github.com/openfoodfacts/smooth-app
+  website: https://world.openfoodfacts.org/
+  fdroid: https://f-droid.org/packages/openfoodfacts.github.scrachx.openfood/
+  play: https://play.google.com/store/apps/details?id=org.openfoodfacts.scanner
+  appstore: https://apps.apple.com/app/id588797948
+reviewed_on: 2026-12-25
+notes: "Looking up a new product needs the internet. Volunteers enter the data, so always check the label if you have an allergy. The app sends usage statistics; opting out removes your ID but does not stop them. Product edits are public."
