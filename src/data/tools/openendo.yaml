@@ -1,0 +1,26 @@
+name: OpenEndo
+summary: "Endometriosis diary with a pain body map, bleeding, fatigue, food and sleep. Shows patterns over time and makes a PDF for appointments."
+category: cycle
+platforms: [ios, android]
+setup: easy
+privacy:
+  data_location: mixed
+  account_required: false
+  works_offline: true
+exports: [PDF]
+license: MIT
+links:
+  source: https://github.com/HanSur94/endo-app
+  website: https://hansur94.github.io/endo-app/
+  appstore: https://apps.apple.com/app/id6830289220
+reviewed_on: 2026-12-25
+notes: "iPhone and iPad (iOS 18 or later) from the App Store, with optional sync through your own iCloud. The Android version is an early one you install by hand from GitHub; it has no internet permission. Apple Health import is optional and read-only."
+screenshots:
+  - file: ../../assets/tools/openendo/home.png
+    alt: "Home screen showing cycle day 5 with a low confidence estimate, and buttons for a daily check-in and logging today"
+    source: https://github.com/HanSur94/endo-app/blob/736474bdaf2a2d1d523cfe5fa62f0ea957750eb9/docs/screenshots/02-home.png
+    license: MIT
+  - file: ../../assets/tools/openendo/insights.png
+    alt: "Insights screen with a not medical advice notice and a card saying a recent pattern may be linked to more difficult days"
+    source: https://github.com/HanSur94/endo-app/blob/736474bdaf2a2d1d523cfe5fa62f0ea957750eb9/docs/screenshots/05-insights.png
+    license: MIT
