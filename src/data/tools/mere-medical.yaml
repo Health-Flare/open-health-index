@@ -1,0 +1,21 @@
+name: Mere Medical
+summary: "Pull your medical records from several US patient portals into one timeline you can search, even with no internet connection."
+category: records
+platforms: [self-hosted]
+setup: hard
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+exports: [JSON]
+license: MIT
+links:
+  source: https://github.com/cfu288/mere-medical
+  website: https://meremedical.co/
+reviewed_on: 2026-12-25
+notes: "US portals only, such as MyChart, Cerner and athenahealth. You run the server and register for access with each portal system. Records are kept in your browser, with an optional password. The optional AI chat can use your own computer or OpenAI."
+screenshots:
+  - file: ../../assets/tools/mere-medical/timeline.png
+    alt: "Timeline of a sample patient's records by date, with cards for immunizations and lab panels from a hospital"
+    source: https://github.com/cfu288/mere-medical/blob/21581534dab78829d621560567f3527c0ba0cefe/images/timeline-desktop.png
+    license: MIT
