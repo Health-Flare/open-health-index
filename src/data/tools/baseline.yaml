@@ -1,0 +1,24 @@
+name: The Baseline
+summary: "A gentle daily check on food, movement, sleep and medications for days when the basics are hard. No streaks and no pressure."
+category: mood
+platforms: [android]
+setup: medium
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+license: MIT
+links:
+  source: https://github.com/anrinion/baseline
+  fdroid: https://f-droid.org/packages/io.github.anrinion.baseline/
+reviewed_on: 2026-12-25
+notes: "Has no internet permission. Entries reset each day, so it's a prompt rather than a diary and has nothing to export. The developer warns not to use its medication reminders where a late dose is dangerous. In English and Russian."
+screenshots:
+  - file: ../../assets/tools/baseline/main.png
+    alt: "Main screen with mood faces, hours of sleep, two medication checkboxes, movement buttons, a grounding button and food portions"
+    source: https://github.com/anrinion/baseline/blob/07a5828d06beb1735d966a07b2d790a31dd8a318/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png
+    license: MIT
+  - file: ../../assets/tools/baseline/sleep.png
+    alt: "Sleep panel with sliders for bedtime and wake up time, showing a sleep duration of 8 hours"
+    source: https://github.com/anrinion/baseline/blob/07a5828d06beb1735d966a07b2d790a31dd8a318/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png
+    license: MIT
