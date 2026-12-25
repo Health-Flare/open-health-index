@@ -1,0 +1,28 @@
+name: Diaguard
+summary: "Diabetes diary for blood sugar, insulin, meals, HbA1c, weight and blood pressure, with graphs and reports you can share with your care team."
+category: diabetes
+platforms: [android]
+setup: easy
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+exports: [PDF, CSV]
+license: GPL-3.0-or-later
+links:
+  source: https://github.com/Faltenreich/Diaguard
+  website: https://diaguard.wordpress.com
+  fdroid: https://f-droid.org/packages/com.faltenreich.diaguard/
+  play: https://play.google.com/store/apps/details?id=com.faltenreich.diaguard
+safety_critical: true
+reviewed_on: 2026-12-25
+notes: "Includes an insulin dose calculator that uses factors you enter, so set it up with your care team. The food search uses the internet (Open Food Facts); the diary does not. An iPhone version is in development."
+screenshots:
+  - file: ../../assets/tools/diaguard/home.png
+    alt: "Home screen with the latest blood sugar reading of 120, today's highs and lows, averages, estimated HbA1c and a weekly trend line"
+    source: https://github.com/Faltenreich/Diaguard/blob/132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png
+    license: GPL-3.0-or-later
+  - file: ../../assets/tools/diaguard/entry.png
+    alt: "New entry form with date and time, tags, a note, a reminder, a blood sugar value and a meal with carbohydrates"
+    source: https://github.com/Faltenreich/Diaguard/blob/132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png
+    license: GPL-3.0-or-later
