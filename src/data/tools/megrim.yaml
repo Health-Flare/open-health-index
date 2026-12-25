@@ -1,0 +1,26 @@
+name: Megrim
+summary: "Log migraines with one tap, add symptoms, triggers and what you took, see how often they happen, and print a PDF for your appointment."
+category: symptoms
+platforms: [android, ios]
+setup: easy
+privacy:
+  data_location: device
+  account_required: false
+  works_offline: true
+exports: [PDF, CSV, JSON]
+license: GPL-3.0-or-later
+links:
+  source: https://github.com/smaegley/megrim
+  fdroid: https://f-droid.org/packages/org.maegley.megrim/
+  appstore: https://apps.apple.com/us/app/megrim-migraine-diary/id6808385548
+reviewed_on: 2026-12-25
+notes: "On Android it comes from F-Droid, not Google Play. Weather is off by default; if you turn it on, your rough location (about 1 km) and entry dates go to Open-Meteo. Searching for a place name also uses the internet."
+screenshots:
+  - file: ../../assets/tools/megrim/log.png
+    alt: "Log screen showing 8 days since the last migraine, with a large Log migraine button and a No migraine today button"
+    source: https://github.com/smaegley/megrim/blob/5dba4590905f742f24721d4274ebd70079d3d293/fastlane/metadata/android/en-US/images/phoneScreenshots/01-log.png
+    license: GPL-3.0-or-later
+  - file: ../../assets/tools/megrim/analytics.png
+    alt: "Analytics screen with totals, average severity and duration, and a bar chart of migraine days per month"
+    source: https://github.com/smaegley/megrim/blob/5dba4590905f742f24721d4274ebd70079d3d293/fastlane/metadata/android/en-US/images/phoneScreenshots/02-analytics-overview.png
+    license: GPL-3.0-or-later
